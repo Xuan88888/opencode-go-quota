@@ -5,9 +5,16 @@
   "description": "在 Codex 侧栏左下角显示 OpenCode Go 的 5 小时 / 周 / 月剩余额度、重置倒计时与预计可用日期，支持收起成单行胶囊。",
   "author": "Xuan88888",
   "license": "MIT",
-  "repository": "https://github.com/Xuan88888/opencode-go-quota",
+  "repository": "Xuan88888/opencode-go-quota",
   "homepage": "https://github.com/Xuan88888/opencode-go-quota",
-  "keywords": ["opencode", "opencode-go", "quota", "usage", "sidebar", "额度"],
+  "keywords": [
+    "opencode",
+    "opencode-go",
+    "quota",
+    "usage",
+    "sidebar",
+    "额度"
+  ],
   "engines": {
     "codexpp": 1
   },
@@ -28,5 +35,8 @@
   },
   "icon": "assets/icon.svg",
   "preview": "assets/preview.png",
-  "screenshots": ["assets/preview.png", "assets/preview-detail.png"]
+  "screenshots": [
+    "assets/preview.png",
+    "assets/preview-detail.png"
+  ]
 }
